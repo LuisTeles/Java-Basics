@@ -1,5 +1,3 @@
-import java.sql.SQLOutput;
-
 public class Main {
     static void main() {
 
@@ -17,7 +15,7 @@ public class Main {
         addExclamationPoint("hot dogs");
 
         //import from other files
-        animal a = new animal();
+        Animal a = new Animal();
         String dog = a.dog();
         System.out.println(dog);
 
